@@ -5,7 +5,6 @@ const NAV_CONFIG = {
 		{ id: 'appointments', label: 'Appointments',    icon: '📅' },
 		{ id: 'records',      label: 'Medical Records', icon: '📋' },
 		{ id: 'billing',      label: 'Billing',         icon: '💳' },
-		{ id: 'pharmacy',     label: 'Pharmacy',        icon: '💊' },
 	],
 	DOCTOR: [
 		{ id: 'dashboard',    label: 'Dashboard',    icon: '📊' },
@@ -14,24 +13,11 @@ const NAV_CONFIG = {
 		{ id: 'schedule',     label: 'Schedule',     icon: '🗓️' },
 		{ id: 'ai-tools',     label: 'AI Tools',     icon: '🧠' },
 	],
-	ADMIN: [
-		{ id: 'dashboard',  label: 'Dashboard',  icon: '📊' },
-		{ id: 'users',      label: 'Users',      icon: '👥' },
-		{ id: 'analytics',  label: 'Analytics',  icon: '📈' },
-		{ id: 'activity',   label: 'Activity',   icon: '📝' },
-		{ id: 'settings',   label: 'Settings',   icon: '⚙️' },
-	],
 	NURSE: [
 		{ id: 'dashboard',    label: 'Dashboard',    icon: '📊' },
 		{ id: 'patients',     label: 'Patients',     icon: '👥' },
 		{ id: 'vitals',       label: 'Vitals',       icon: '❤️' },
 		{ id: 'tasks',        label: 'Tasks',        icon: '✅' },
-	],
-	PHARMACY: [
-		{ id: 'dashboard',   label: 'Dashboard',   icon: '📊' },
-		{ id: 'orders',      label: 'Orders',      icon: '📦' },
-		{ id: 'inventory',   label: 'Inventory',   icon: '🏪' },
-		{ id: 'prescriptions', label: 'Prescriptions', icon: '📝' },
 	],
 };
 

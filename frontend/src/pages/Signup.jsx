@@ -6,8 +6,6 @@ import authService from '../services/authService.js';
 const ROLES = [
 	{ value: 'PATIENT',  label: 'Patient',  icon: '🩺', desc: 'Book appointments & track health' },
 	{ value: 'DOCTOR',   label: 'Doctor',   icon: '👨‍⚕️', desc: 'Manage patients & consultations' },
-	{ value: 'ADMIN',    label: 'Admin',    icon: '🛡️', desc: 'System administration' },
-	{ value: 'PHARMACY', label: 'Pharmacy', icon: '💊', desc: 'Manage orders & inventory' },
 ];
 
 // Must exactly match DoctorModel enum
@@ -83,7 +81,7 @@ export default function Signup() {
 
 			if (data.accessToken) authService.setAccessToken(data.accessToken);
 
-			const routes = { PATIENT: '/patient', DOCTOR: '/doctor', ADMIN: '/admin', PHARMACY: '/pharmacy' };
+			const routes = { PATIENT: '/patient', DOCTOR: '/doctor' };
 			navigate(routes[form.role] || '/patient');
 
 		} catch (err) {
@@ -112,7 +110,7 @@ export default function Signup() {
 				{/* Role selection */}
 				<div>
 					<label className="block text-sm font-medium text-text-primary mb-2">I am a</label>
-					<div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
+					<div className="grid grid-cols-2 gap-2">
 						{ROLES.map(r => (
 							<button
 								key={r.value}
